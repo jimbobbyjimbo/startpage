@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["unicorn", "typescript", "react", "oxc", "nextjs", "jsx-a11y", "import"],
+  "rules": {
+    "react/rules-of-hooks": "error"
+  },
+  "options": {
+    "typeAware": true,
+    "typeCheck": true
+  },
+  "ignorePatterns": [".next/**", "public/**", "out/**", "build/**", "next-env.d.ts"],
+  "env": {
+    "builtin": true
+  }
+}
